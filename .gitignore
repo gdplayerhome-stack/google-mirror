@@ -1,0 +1,7 @@
+dist/
+__pycache__/
+*.pyc
+*.log
+.env
+check_rss.py
+rss_check_result.json
