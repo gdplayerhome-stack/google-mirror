@@ -506,6 +506,9 @@ def build_site(posts: list[dict[str, Any]]) -> None:
     DIST_DIR.mkdir(parents=True, exist_ok=True)
     write_text(DIST_DIR / ".nojekyll", "")
     write_text(DIST_DIR / "assets" / "style.css", CSS.strip() + "\n")
+    # Preserve any Google Search Console HTML verification files placed at repo root
+    for vfile in ROOT.glob("google*.html"):
+        write_text(DIST_DIR / vfile.name, vfile.read_text(encoding="utf-8"))
 
     sitemap_entries: list[tuple[str, str]] = []
     latest_date = posts[0]["published_date"] if posts else datetime.now(tz=KST).strftime("%Y-%m-%d")
