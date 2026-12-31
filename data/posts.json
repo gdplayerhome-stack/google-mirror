@@ -1,5 +1,56 @@
 [
   {
+    "key": "newsbreaker/224538912304",
+    "blog_id": "newsbreaker",
+    "blog_name": "노머니핫이슈",
+    "log_no": "224538912304",
+    "title": "[2026.12.31] 1월 시중은행 신용대출 연소득 한도 복원, 모기지보험 재개",
+    "original_url": "https://blog.naver.com/newsbreaker/224538912304",
+    "published_at": "2027-01-01T05:00:20+09:00",
+    "published_date": "2027-01-01",
+    "published_display": "2027-01-01 05:00 KST",
+    "category": "노머니핫이슈",
+    "tags": [
+      "시중은행대출",
+      "신용대출한도",
+      "모기지보험재개",
+      "MCIMCG",
+      "방공제",
+      "주담대갈아타기",
+      "DSR규제",
+      "2027금융정책",
+      "노머니핫이슈"
+    ],
+    "summary": "연간 가계대출 총량 관리 한도가 새롭게 설정되는 2027년 1월을 맞아 신한·우리·하나은행이 기존 1억 원(마이너스통장 5,000만 원)으로 묶어 두었던 신용대출 자체 상한을 풀고 '연소득 범위 내'로 한도를 복원하며, KB국민·우리·신한은행에서는 소액임차보증금 차감(방공제)을 막아 주는 모기지보험(MCI·MCG) 연계 주택담보대출 취급도 재개됩니다. 2026년 연말에는 은행권이 연간 가계대출 총량 목표를 맞추기 위해 신용대출 한도를 1,000만~1억 원 수준으로 줄이고, 비대면 창구와 대환대출, 모기지보험 가입까지 일시 중단하면서 실수요자들까지 자금 조달에 애를 먹었습니다. 새해 들어 은행별 총량 한도가 초기화되면서 주요 시.......",
+    "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfMjQ1/MDAxNzk4NzQ3MjEyNzA5.GGmekLLBROKvTc1mxiWXbZQzkK1M1OvuU_vG9i7ZsN8g.Kn4JyWndnX8ZJii1NTFvfHgQg82KkxzdhCulZDmPjBkg.PNG/%2820261231_230000%292027%B3%E21%BF%F9_%BD%C3%C1%DF%C0%BA%C7%E0_%BD%C5%BF%EB%B4%EB%C3%E2%BF%AC%BC%D2%B5%E6%C7%D1%B5%B5%BA%B9%BF%F8_%B8%F0%B1%E2%C1%F6%BA%B8%C7%E8%C0%E7%B0%B3_L3V8.png?type=s3"
+  },
+  {
+    "key": "noppaku/224538909850",
+    "blog_id": "noppaku",
+    "blog_name": "노빠꾸테크토닉",
+    "log_no": "224538909850",
+    "title": "[2026.12.31] 네오위즈 피망 5만7천명 정보 유출, CI와 보안 확인",
+    "original_url": "https://blog.naver.com/noppaku/224538909850",
+    "published_at": "2027-01-01T04:50:40+09:00",
+    "published_date": "2027-01-01",
+    "published_display": "2027-01-01 04:50 KST",
+    "category": "노빠꾸테크토닉",
+    "tags": [
+      "네오위즈피망",
+      "피망개인정보유출",
+      "연계정보CI",
+      "클라우드접근키",
+      "게임계정보안",
+      "2단계인증",
+      "KISA",
+      "개인정보보호위원회",
+      "노빠꾸테크토닉",
+      "보안점검"
+    ],
+    "summary": "국내 게임 포털 '피망(Pmang)'에서 5만 6,926명의 회원번호와 연계정보(CI) 등이 해킹으로 유출된 사실이 뒤늦게 공지되면서, 이름·전화번호·비밀번호가 빠졌다면 정말 안심해도 되는지 궁금해하는 이용자가 늘고 있습니다. 네오위즈는 2026년 12월 29일 피망 홈페이지를 통해 이 같은 개인정보 유출 사실을 알렸습니다. 12월 10일경 외부 공격자가 클라우드 서비스 접근 키를 이용해 피망 클라우드 저장소에 보관된 파일 일부를 빼돌린 정황을 인지한 뒤, 다음 날인 11일 접근 키를 모두 차단하고 개인정보보호위원회와 한국인터넷진흥원(KISA)에 신고했다는 설명입니다. 비밀번호 직접 로그인 중심에서 바뀐 클라우드 키 보안 과거 개.......",
+    "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfMTk5/MDAxNzk4NzQ2NjMzMjEx.PmVJP0J7jWXLmiXTXxhiKTKbPjiD8XFTxkhZ-kWP0msg.SWLB7T-UtdSnr5dRd47MO61BEUogVZfIIqGN4YkM0Bgg.PNG/%2820261231_170000%29%B3%D7%BF%C0%C0%A7%C1%EE%C7%C7%B8%C1_5%B8%B87%C3%B5%B8%ED%C0%AF%C3%E2_CI%BA%B8%BE%C8%C8%AE%C0%CE_L7M4.png?type=s3"
+  },
+  {
     "key": "noppakuc/224538904589",
     "blog_id": "noppakuc",
     "blog_name": "커스티바이브",
