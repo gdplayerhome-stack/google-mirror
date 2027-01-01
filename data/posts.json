@@ -1,5 +1,78 @@
 [
   {
+    "key": "noppaku/224539239439",
+    "blog_id": "noppaku",
+    "blog_name": "노빠꾸테크토닉",
+    "log_no": "224539239439",
+    "title": "[2027.01.01] GPT-6.3, 재학습 없이 AI 가중치 수리·성능 78% 복구",
+    "original_url": "https://blog.naver.com/noppaku/224539239439",
+    "published_at": "2027-01-01T12:48:12+09:00",
+    "published_date": "2027-01-01",
+    "published_display": "2027-01-01 12:48 KST",
+    "category": "노빠꾸테크토닉",
+    "tags": [
+      "GPT63",
+      "가중치공간프로그래밍",
+      "AI모델수리",
+      "오픈AI",
+      "큐원35",
+      "AI에이전트",
+      "모델최적화",
+      "노빠꾸테크토닉"
+    ],
+    "summary": "오픈AI의 GPT-6.3이 데이터를 다시 학습시키지 않고도 다른 AI 모델의 내부 수치인 가중치를 직접 고쳐 특정 행동 규칙을 심고, 학습 도중 성능이 망가진 모델까지 복구하는 실험에 성공했습니다. AI가 외부 도구만 다루는 수준을 넘어 다른 모델의 신경망 내부를 직접 수술하는 단계로 진입했음을 보여주는 연구 결과입니다. 저장대학교와 상하이테크대학교, 맥스루프 AI 연구진은 2026년 12월 28일 논문 '에이전트가 모델 가중치를 다시 쓸 수 있을 때(When Agents Can Rewrite Model Weights)'를 공개하고 29일 수정본을 발표했습니다. 그동안 AI 모델의 성격을 바꾸거나 오류를 잡으려면 막대한 연산 자원을 들여 추가 데이터를 학.......",
+    "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfNzAg/MDAxNzk4Nzc1Mjg0NzQ1.o_wrezU3jqkMCO_CXkrRLW0CPxkFCmY-llbC6nFXOlYg.4j9-rEdDdBithULChYV3Lckr8am-OOsNS97aXW2fei0g.PNG/%2820270101_040000%29GPT63_%C0%E7%C7%D0%BD%C0%BE%F8%C0%CC_AI%B0%A1%C1%DF%C4%A1%BC%F6%B8%AE_%BC%BA%B4%C9%BC%D5%BD%C778%C6%DB%BC%BE%C6%AE%BA%B9%B1%B8_H9K4.png?type=s3"
+  },
+  {
+    "key": "newsbreaker/224539227246",
+    "blog_id": "newsbreaker",
+    "blog_name": "노머니핫이슈",
+    "log_no": "224539227246",
+    "title": "[2027.01.01] 서울 공공분양 공급 '0가구', 입주도 평균 37개월 걸려",
+    "original_url": "https://blog.naver.com/newsbreaker/224539227246",
+    "published_at": "2027-01-01T12:36:21+09:00",
+    "published_date": "2027-01-01",
+    "published_display": "2027-01-01 12:36 KST",
+    "category": "노머니핫이슈",
+    "tags": [
+      "서울공공분양",
+      "공공분양공급0가구",
+      "입주지연",
+      "평균37개월",
+      "분양가상한제",
+      "수도권청약",
+      "왕숙2",
+      "2027청약계획",
+      "노머니핫이슈"
+    ],
+    "summary": "한국토지주택공사(LH)와 서울주택도시개발공사(SH) 등에 대한 2026년 12월 31일 조사 결과 2025년 6월부터 2026년 12월까지 서울에서 신규 입주자모집공고를 낸 일반 공공분양주택이 '0가구'로 나타났으며, 2026년 경기·인천에서 공고된 공공분양주택 27곳의 입주 소요 기간도 평균 37개월로 3년을 넘어선 것으로 파악됐습니다. 분양가상한제와 저금리 전용 모기지가 적용돼 무주택 청약 대기자들이 가장 손꼽아 기다리는 서울 공공분양 공급이 사실상 끊기면서, 민간 분양 위주의 높은 분양가 부담과 입주 지연이라는 이중고가 2027년에도 이어질 수 있다는 우려가 커지고 있습니다. 특히 내 집 마련을 위해 청약통장을 오랜 기간 유.......",
+    "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfMjg0/MDAxNzk4Nzc0NTc0Njk5.icYCI97Z75LlubioXawjxxvc5Z9tRn6wtLaZ7JrMfDEg.-VxmoiAlqknGYtayZRLHf-Qppx-tfGf1w1ilh8VcNUEg.PNG/%2820270101_190000%29%BC%AD%BF%EF%B0%F8%B0%F8%BA%D0%BE%E7_%B0%F8%B1%DE0%B0%A1%B1%B8_%C0%D4%C1%D6%C6%F2%B1%D537%B0%B3%BF%F9_%B0%F8%B1%DE%C1%F6%BF%AC%BF%F8%C0%CE_T5N8.png?type=s3"
+  },
+  {
+    "key": "noppakuc/224539207819",
+    "blog_id": "noppakuc",
+    "blog_name": "커스티바이브",
+    "log_no": "224539207819",
+    "title": "[2027.01.01] 새해 떡국 혈당 부담 낮춘 새송이버섯, 비타민C 21.4mg",
+    "original_url": "https://blog.naver.com/noppakuc/224539207819",
+    "published_at": "2027-01-01T12:17:08+09:00",
+    "published_date": "2027-01-01",
+    "published_display": "2027-01-01 12:17 KST",
+    "category": "일상꿀팁",
+    "tags": [
+      "버섯떡국",
+      "새송이버섯떡국",
+      "혈당관리떡국",
+      "새해떡국레시피",
+      "김소형박사",
+      "비타민C",
+      "일상꿀팁",
+      "커스티바이브"
+    ],
+    "summary": "새해 첫날 따뜻한 떡국 한 그릇을 앞에 두고도 높은 탄수화물 함량 때문에 식후 혈당이 오를까 걱정하는 분들이 많습니다. 이때 떡국떡의 양을 절반으로 줄이는 대신 얇게 썬 새송이버섯을 듬뿍 넣으면 쫄깃한 식감은 그대로 살리면서도 혈당 부담과 영양 균형을 함께 챙길 수 있습니다. 김소형 한의학 박사는 최근 자신의 유튜브 채널을 통해 혈당 관리 중에도 부담 없이 즐길 수 있는 '버섯 떡국' 조리법을 소개했습니다. 일반적인 떡국은 정제 탄수화물인 흰 가래떡이 주재료여서 섭취 후 혈당을 빠르게 끌어올리는 특성이 있습니다. 특히 명절이나 새해 아침에는 만두나 전, 잡채, 식혜처럼 탄수화물과 당류가 많은 음식을 함께 먹.......",
+    "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDFfMTE3/MDAxNzk4NzczNDIxODg4.1pnETO37-cfrMht_9vr_e7T_f_Fs0Y1i4UR3jSoTE7Qg.5u7la-yFyiuEiPcfa8C-r3K1o-3S2G7roxnb_PFx4Ocg.PNG/%2820270101_040000%29%BB%F5%C7%D8%B6%B1%B1%B9_%C7%F7%B4%E7%BA%CE%B4%E3%B3%B7%C3%E1_%BB%F5%BC%DB%C0%CC%B9%F6%BC%B8%B7%B9%BD%C3%C7%C7_%BA%F1%C5%B8%B9%CEC21%C1%A14mg_T6B8.png?type=s3"
+  },
+  {
     "key": "noppaku/224539179635",
     "blog_id": "noppaku",
     "blog_name": "노빠꾸테크토닉",
