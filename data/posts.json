@@ -1,5 +1,56 @@
 [
   {
+    "key": "noppaku/224540096900",
+    "blog_id": "noppaku",
+    "blog_name": "노빠꾸테크토닉",
+    "log_no": "224540096900",
+    "title": "[2027.01.01] 깃허브 Omega 스타 7,900개, 장기 실행 에이전트",
+    "original_url": "https://blog.naver.com/noppaku/224540096900",
+    "published_at": "2027-01-02T07:51:58+09:00",
+    "published_date": "2027-01-02",
+    "published_display": "2027-01-02 07:51 KST",
+    "category": "노빠꾸테크토닉",
+    "tags": [
+      "OmegaAI에이전트",
+      "future_agi",
+      "오픈소스에이전트",
+      "GitHub트렌딩",
+      "AI에이전트팀",
+      "장기실행에이전트",
+      "Node22",
+      "TypeScript",
+      "개발자도구",
+      "노빠꾸테크토닉"
+    ],
+    "summary": "한 번 질문하고 답을 받는 단발성 챗봇을 넘어 몇 시간에서 며칠 단위로 목표를 추적하며 스스로 상태를 이어가는 장기 실행 AI 에이전트 팀 프레임워크 'Omega(future-agi/omega)'가 깃허브 공개 20일 만에 스타 7,900개를 돌파했습니다. 확인 시점 기준 스타 7,901개, 포크 174개를 기록한 Omega는 특히 12월 23일부터 30일까지 최근 일주일 사이에만 스타 4,951개가 새로 붙으며 깃허브 트렌딩 상위권에 올랐습니다. 12월 10일 저장소가 처음 생성된 뒤 불과 20일 만인 12월 29일 v1.17.0 버전까지 배포됐고, CLI 아카이브와 VS Code 확장 프로그램, SBOM(소프트웨어 자재명세서) 및 서명 파일까지 릴리스에 포함하며 빠른 업데이트.......",
+    "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDJfMjgx/MDAxNzk4ODQzOTExMjY4.eBJDqJEPKv3IgIa8oyVMo1yEb63dbUllxiCZPUlikN4g.S0Y6XhxABJBoLuy7K1yaodLD0p48_1XTOAcyfVXmsxkg.PNG/%2820270101_220500%29%B1%EA%C7%E3%BA%EAOmega_%BD%BA%C5%B87900%B0%B3_%C0%E5%B1%E2%BD%C7%C7%E0AI%BF%A1%C0%CC%C0%FC%C6%AE%C6%C0_v1170_Y6P9.png?type=s3"
+  },
+  {
+    "key": "noppakuc/224540088577",
+    "blog_id": "noppakuc",
+    "blog_name": "커스티바이브",
+    "log_no": "224540088577",
+    "title": "[2027.01.01] 2027 아이돌봄 초등 최대 85% 지원, 시간당 2,014원",
+    "original_url": "https://blog.naver.com/noppakuc/224540088577",
+    "published_at": "2027-01-02T07:34:08+09:00",
+    "published_date": "2027-01-02",
+    "published_display": "2027-01-02 07:34 KST",
+    "category": "돈 되는 정보",
+    "tags": [
+      "아이돌봄서비스",
+      "2027아이돌봄",
+      "초등돌봄지원",
+      "아이돌보미본인부담",
+      "시간당2014원",
+      "양육공백",
+      "중위소득250",
+      "돌봄지원",
+      "커스티바이브"
+    ],
+    "summary": "성평등가족부가 2026년 12월 30일 발표한 2027년 아이돌봄서비스 제도 개선에 따라 2027년 1월 1일부터 만 6~12세 초등 자녀 가구의 정부지원 비율이 5~10%포인트 올라 0~5세와 동일해지며, 기준 중위소득 250% 이하 양육 공백 가정은 시간당 최소 2,014원(가형 기준)으로 이용할 수 있게 됩니다. 기본 이용요금이 5% 오르더라도 초등 자녀 가구는 지원율 상향 폭이 더 커서 실질 부담이 내려갑니다. 지금까지는 같은 아이돌봄서비스를 이용해도 초등학생 자녀의 정부지원 비율이 미취학 아동보다 낮아 초등 입학 후 돌봄비 부담이 갑자기 커지는 문제가 있었습니다. 2027년에는 기본 이용요금이 5% 오르지만 초등 자녀 가구의 지원율 상향 폭이.......",
+    "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDJfMjIw/MDAxNzk4ODQyODQxMjYw.cAD0lY7iFDpSb1BePIBGMiS0LcWErM_9y3XBQmpAQHQg.W-Vw9fZvmmAjj-LI3ko6tgckmJ1_B-pkZfmslZg2x9Ug.PNG/%2820270101_190500%292027%B3%E2%BE%C6%C0%CC%B5%B9%BA%BD%BC%AD%BA%F1%BD%BA_%C3%CA%B5%EE%C0%DA%B3%E0%C3%D6%B4%EB85%C6%DB%BC%BE%C6%AE_%BD%C3%B0%A3%B4%E72014%BF%F8_M3T6.png?type=s3"
+  },
+  {
     "key": "noppakuc/224540074516",
     "blog_id": "noppakuc",
     "blog_name": "커스티바이브",
