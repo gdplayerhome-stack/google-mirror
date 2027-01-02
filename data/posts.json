@@ -1,5 +1,53 @@
 [
   {
+    "key": "noppaku/224540627706",
+    "blog_id": "noppaku",
+    "blog_name": "노빠꾸테크토닉",
+    "log_no": "224540627706",
+    "title": "[2027.01.02] 앤트로픽 클로드 앱, 외부 업체에 대화 제목 전송",
+    "original_url": "https://blog.naver.com/noppaku/224540627706",
+    "published_at": "2027-01-02T17:28:59+09:00",
+    "published_date": "2027-01-02",
+    "published_display": "2027-01-02 17:28 KST",
+    "category": "노빠꾸테크토닉",
+    "tags": [
+      "클로드보안논란",
+      "앤트로픽",
+      "시프트Sift",
+      "대화제목전송",
+      "AI프라이버시",
+      "데스크톱앱보안",
+      "기업AI거버넌스",
+      "노빠꾸테크토닉"
+    ],
+    "summary": "AI 안전성과 보안을 핵심 가치로 내세워 온 앤트로픽(Anthropic)의 '클로드(Claude)' 데스크톱 앱이 사기·부정 이용 방지 외부 업체 '시프트(Sift)'에 사용자의 비공개 대화 제목과 기기 정보를 전송한 사실이 드러나 논란이 커지고 있습니다. 특히 개인 건강 상담 같은 민감한 주제가 담긴 대화 제목까지 평문으로 전달됐으며, 직전 달 중단된 비공개 기기 정보 수집 기능과 달리 기업 고객 역시 추적 대상에서 제외되지 않은 것으로 조사됐습니다. AI 연구원 데이비드 벨라미(David Bellamy)는 2026년 12월 31일(현지시간) GitHub를 통해 맥OS용 클로드 데스크톱 앱의 네트워크 전송 기록을 공개했습니다. 대화 본문 전체.......",
+    "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDJfMjQw/MDAxNzk4ODc4NTMyNTAy.F4yfxSQ_Mol0UlPNlNz0Gt0Sw8OX4tFiEVBbVHwSiQog.teFTQgbgrCMyzOF6Gmp766qSnveJj-3LKZQZgqLMie4g.PNG/%2820270102_150000%29%BE%D8%C6%AE%B7%CE%C7%C8_%C5%AC%B7%CE%B5%E5%B5%A5%BD%BA%C5%A9%C5%E9%BE%DB_%BF%DC%BA%CE%BE%F7%C3%BC%BD%C3%C7%C1%C6%AE_%B4%EB%C8%AD%C1%A6%B8%F1%C0%FC%BC%DB%B3%ED%B6%F5_N3C6.png?type=s3"
+  },
+  {
+    "key": "noppakuc/224540626515",
+    "blog_id": "noppakuc",
+    "blog_name": "커스티바이브",
+    "log_no": "224540626515",
+    "title": "[2027.01.02] 스테인리스 텀블러에 뱅쇼·와인·탄산주, 담아도 될까",
+    "original_url": "https://blog.naver.com/noppakuc/224540626515",
+    "published_at": "2027-01-02T17:27:41+09:00",
+    "published_date": "2027-01-02",
+    "published_display": "2027-01-02 17:27 KST",
+    "category": "일상꿀팁",
+    "tags": [
+      "스테인리스텀블러",
+      "뱅쇼보관",
+      "산성음료텀블러",
+      "탄산음료텀블러",
+      "텀블러세척법",
+      "주방용품관리",
+      "생활꿀팁",
+      "커스티바이브"
+    ],
+    "summary": "겨울철 야외 나들이나 캠핑에서 따뜻한 뱅쇼나 와인, 시원한 하이볼을 휴대하기 위해 보온·보냉력이 좋은 스테인리스 텀블러를 꺼내 드는 경우가 많습니다. 결론부터 말씀드리면 짧은 시간 담아 마시는 것 자체는 큰 문제가 없지만, 용기의 단열 구조와 음료의 산도·탄산 여부를 구분하지 않고 오래 보관하거나 밀폐 뚜껑을 닫으면 화상이나 부식, 압력 사고로 이어질 수 있어 주의가 필요합니다. 스테인리스는 튼튼하고 녹이 잘 슬지 않아 만능 용기처럼 여기기 쉽습니다. 하지만 음료의 온도와 화학적 성질, 텀블러 뚜껑의 밀폐 구조가 서로 맞물리면 예상치 못한 안전 문제가 생길 수 있습니다. 겨울철 뱅쇼부터 여름·실내 하이볼까지 텀블러.......",
+    "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDJfMjcx/MDAxNzk4ODc4NDQ2NzUz.GcjxwGsIEA3vxNNajqMxjAEK143Udjdmm3y2-cryY1Ug.EB_fqNgmvaiQyEaWzUulDcjPrYyZL8nvOE9naQ4_uegg.PNG/%2820270102_140000%29%BD%BA%C5%D7%C0%CE%B8%AE%BD%BA%C5%D2%BA%ED%B7%AF_%B9%F0%BC%EE%BF%CD%C0%CE%C5%BA%BB%EA%C1%D6_%BB%EA%BC%BA%C0%BD%B7%E1%BA%B8%B0%FC%C1%D6%C0%C7%B9%FD_Q7W2.png?type=s3"
+  },
+  {
     "key": "noppakuc/224540587785",
     "blog_id": "noppakuc",
     "blog_name": "커스티바이브",
