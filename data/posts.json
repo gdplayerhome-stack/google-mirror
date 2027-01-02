@@ -1,5 +1,77 @@
 [
   {
+    "key": "noppakuc/224540502813",
+    "blog_id": "noppakuc",
+    "blog_name": "커스티바이브",
+    "log_no": "224540502813",
+    "title": "[2027.01.02] 구직급여 상한 하루 7만568원, 고용보험 월 보수 80만 원",
+    "original_url": "https://blog.naver.com/noppakuc/224540502813",
+    "published_at": "2027-01-02T15:22:56+09:00",
+    "published_date": "2027-01-02",
+    "published_display": "2027-01-02 15:22 KST",
+    "category": "돈 되는 정보",
+    "tags": [
+      "고용보험가입기준",
+      "월보수80만원",
+      "구직급여상한",
+      "실업급여보험료율",
+      "7만568원",
+      "복수사업장고용보험",
+      "단시간근로자",
+      "커스티바이브"
+    ],
+    "summary": "2027년 1월 1일부터 고용보험 가입 기준이 기존의 '월 60시간(주 15시간)'에서 '월 보수 80만 원 이상'으로 전면 개편되고, 구직급여 하루 상한액도 6만 8,100원에서 7만 568원으로 인상됩니다. 2026년 12월 31일 개정 시행령이 공포돼 2027년 1월 1일 곧바로 효력이 발생하면서 단시간 근로자와 여러 곳에서 일하는 복수 사업장 근로자의 가입 범위와 실업급여 수령액 기준이 크게 달라지게 됩니다. 그동안은 근무 시간이 짧더라도 시급이 높은 직종에서 일하거나 여러 아르바이트를 병행해 상당한 소득을 올리는 근로자라도, 한 사업장 기준 주 15시간을 넘기지 못하면 고용보험 가입 대상에서 빠지는 사각지대가 존재했습.......",
+    "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDJfMjYg/MDAxNzk4ODcwOTY4NzIy.bArB5BF-Uxnpj5ZepJXGF3o5zIfnbZuC0c3cWNGjHhgg.zv_1BXg-kABwjTW7A4yZ9oKlbVovQmetF2OH7WK5DuYg.PNG/%2820270102_120500%29%B1%B8%C1%F7%B1%DE%BF%A9%BB%F3%C7%D1_%C7%CF%B7%E770568%BF%F8_%B0%ED%BF%EB%BA%B8%C7%E8%B0%A1%C0%D4%B1%E2%C1%D8_%BF%F9%BA%B8%BC%F680%B8%B8%BF%F8_U7N4.png?type=s3"
+  },
+  {
+    "key": "noppaku/224540474055",
+    "blog_id": "noppaku",
+    "blog_name": "노빠꾸테크토닉",
+    "log_no": "224540474055",
+    "title": "[2027.01.02] GitHub VoxCPM2 스타 4.7만, 토크나이저 없는 TTS",
+    "original_url": "https://blog.naver.com/noppaku/224540474055",
+    "published_at": "2027-01-02T14:53:24+09:00",
+    "published_date": "2027-01-02",
+    "published_display": "2027-01-02 14:53 KST",
+    "category": "노빠꾸테크토닉",
+    "tags": [
+      "VoxCPM2",
+      "OpenBMB",
+      "오픈소스TTS",
+      "목소리복제",
+      "VoiceDesign",
+      "Apache2",
+      "로컬AI음성합성",
+      "노빠꾸테크토닉"
+    ],
+    "summary": "영상 제작과 나레이션, AI 음성 에이전트 개발에 활용되는 유료 TTS(음성합성) API의 글자당 과금 부담을 덜어줄 오픈소스 모델 'OpenBMB/VoxCPM(VoxCPM2)'가 GitHub 트렌딩에서 스타 47,000개를 넘어서며 큰 관심을 받고 있습니다. 토크나이저 없이 연속 음성 표현을 직접 생성하는 2B 매개변수 모델로, 한국어를 포함한 30개 언어 지원과 텍스트 설명만으로 목소리를 설계하는 기능, 48kHz 고음질 출력, 그리고 상업적 활용이 가능한 Apache-2.0 라이선스까지 갖춰 크리에이터와 개발자들의 이목을 끌고 있습니다. 2027년 1월 1일 오후 1시 7분 기준 GitHub API 실측 데이터상 OpenBMB/VoxCPM 저장소의 스타 수는 47,151개이며, 코드.......",
+    "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDJfMTA0/MDAxNzk4ODY5MTk2NzUx.W6s1wGnUO_NGhSXgEJfi7qxYEGqaeaK7Jk-ANd5y-g0g.glNqI7Fl79G2PeeyZOMJlZfOe-mJyntOmYWo3bbtfagg.PNG/%2820270102_130500%29GitHub_OpenBMB_VoxCPM2_%C5%E4%C5%A9%B3%AA%C0%CC%C0%FA%BE%F8%B4%C2TTS_%BD%BA%C5%B847151_Apache2_V3P7.png?type=s3"
+  },
+  {
+    "key": "noppakuc/224540467022",
+    "blog_id": "noppakuc",
+    "blog_name": "커스티바이브",
+    "log_no": "224540467022",
+    "title": "[2027.01.02] 노안 안약 넣으면 실내가 어둡게 느껴지는 이유와 원리",
+    "original_url": "https://blog.naver.com/noppakuc/224540467022",
+    "published_at": "2027-01-02T14:46:27+09:00",
+    "published_date": "2027-01-02",
+    "published_display": "2027-01-02 14:46 KST",
+    "category": "건강",
+    "tags": [
+      "노안안약",
+      "노안점안제",
+      "필로카르핀",
+      "핀홀효과",
+      "동공축소",
+      "돋보기안경대신",
+      "안과건강정보",
+      "커스티바이브"
+    ],
+    "summary": "최근 식품의약품안전처가 국내 제약사들의 노안 점안제를 잇달아 허가하면서 돋보기안경 대신 안약으로 가까운 글씨를 보는 시대에 대한 관심이 높아지고 있습니다. 흥미로운 점은 같은 성분의 점안제를 사용한 뒤 스마트폰이나 서류 글씨는 또렷해지는데, 정작 집 안이나 실내 조명이 평소보다 어두침침하게 느껴지는 현상이 나타난다는 것입니다. 이는 약물 성분이 동공 크기를 줄여 초점 범위를 넓히는 '핀홀 효과(Pinhole effect)' 때문에 생기는 자연스러운 광학 반응입니다. 최근 식약처 허가를 받은 태준제약 '뷰사이트점안액1.2%', 대웅제약 '니어에이드점안액1.2%', 제테마 '노아넨점안액1.2%'.......",
+    "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDJfMTQ5/MDAxNzk4ODY4Nzc5Njk5.3vuAt8tORyMoao0FbDk3Zp6M-Sd22R3xdrS_tLPpKWkg.v9DNmNB9hQ3n3_WPOA0IpIoqkaeqjLcqcCibwjzoq6gg.PNG/%2820270102_120000%29%B3%EB%BE%C8%BE%C8%BE%E0%C1%A1%BE%C8%C1%A6%BF%F8%B8%AE_%C7%C9%C8%A6%C8%BF%B0%FA_%BD%C7%B3%BB%C1%B6%B8%ED%BE%EE%B5%CE%BF%F6%C1%F6%B4%C2%C0%CC%C0%AF_W2R8.png?type=s3"
+  },
+  {
     "key": "noppaku/224540441406",
     "blog_id": "noppaku",
     "blog_name": "노빠꾸테크토닉",
