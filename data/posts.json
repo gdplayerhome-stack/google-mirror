@@ -1,5 +1,55 @@
 [
   {
+    "key": "noppaku/224541079338",
+    "blog_id": "noppaku",
+    "blog_name": "노빠꾸테크토닉",
+    "log_no": "224541079338",
+    "title": "[2027.01.02] River-1-Base 공개, 2.66조·100만 토큰 MoE 모델",
+    "original_url": "https://blog.naver.com/noppaku/224541079338",
+    "published_at": "2027-01-03T01:57:11+09:00",
+    "published_date": "2027-01-03",
+    "published_display": "2027-01-03 01:57 KST",
+    "category": "노빠꾸테크토닉",
+    "tags": [
+      "River1Base",
+      "오픈웨이트",
+      "MoE모델",
+      "대형언어모델",
+      "허깅페이스",
+      "100만토큰",
+      "AI인프라",
+      "노빠꾸테크토닉"
+    ],
+    "summary": "2026년 12월 31일 River AI가 초대형 오픈 웨이트 모델 'River-1-Base'를 허깅페이스에 공개하면서 새해 첫 주 AI 개발자 커뮤니티의 시선이 쏠리고 있습니다. 전체 파라미터 2.66조 개라는 압도적인 외형뿐만 아니라 100만 토큰을 넘는 네이티브 컨텍스트 길이, 그리고 파생 모델 명명 조건이 붙은 자체 라이선스까지 짚어볼 대목이 적지 않습니다. 가중치가 공개됐다는 소식만 보고 바로 실무에 투입할 수 있다고 기대하기보다, 아키텍처와 하드웨어 문턱, 라이선스 조항, 그리고 베이스 모델 특유의 후속 학습 필요성을 냉정하게 따져볼 필요가 있습니다. 오픈 웨이트 모델 경쟁이 단순 파라미터 총량 과시를 넘어 활성 파라미터 비.......",
+    "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDNfMjE3/MDAxNzk4OTA5MDI0OTMz.u4scKCOAkO67NqQJiljnDzcXZwahg46vW48LN-fW46Mg.ypAsRnnFwmMN1Clhp5JRo-U9lBDddlR8uc8UrlQZWeUg.PNG/%2820270102_160500%29River1Base%B0%F8%B0%B3_%C0%FC%C3%BC2.66%C1%B6_%C8%B0%BC%BA528%BE%EF%C6%C4%B6%F3%B9%CC%C5%CD_100%B8%B8%C5%E4%C5%AB_MoE_N4P8.png?type=s3"
+  },
+  {
+    "key": "noppakuc/224541078236",
+    "blog_id": "noppakuc",
+    "blog_name": "커스티바이브",
+    "log_no": "224541078236",
+    "title": "[2027.01.02] 포카리 340ml 두 캔 4천원, 1.5L와 100ml 단가 비교",
+    "original_url": "https://blog.naver.com/noppakuc/224541078236",
+    "published_at": "2027-01-03T01:55:03+09:00",
+    "published_date": "2027-01-03",
+    "published_display": "2027-01-03 01:55 KST",
+    "category": "생활정보",
+    "tags": [
+      "포카리스웨트인상",
+      "동아오츠카",
+      "편의점음료가격",
+      "100ml단가",
+      "장바구니물가",
+      "편의점1플러스1",
+      "블루몰",
+      "생활경제",
+      "소비꿀팁",
+      "커스티바이브"
+    ],
+    "summary": "2027년 1월 1일부터 편의점에서 포카리스웨트 340ml 두 캔(총 680ml)을 사려면 1.5L 대용량 페트병 한 병 값과 똑같은 4,000원을 내야 합니다. 동아오츠카는 원부자재 가격 상승과 국제유가 상승에 따른 물류비 부담을 이유로 2025년 1월 주요 제품 가격을 평균 6.3% 올린 지 2년 만에 13개 품목의 가격을 평균 5.2% 인상합니다. 겉보기에는 모든 규격이 똑같이 '100원'씩만 오르는 것처럼 보이지만, 실제 100ml당 단가와 인상 폭을 계산해 보면 소용량 캔을 여러 개 사는 소비자의 체감 물가가 훨씬 크게 뜁니다. 개당 100원 정액 인상, 100ml당 인상액은 4.4배 차이 이번 인상의 핵심은 용량 비례 인상이 아니라 개당 100원 정.......",
+    "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDNfMTYw/MDAxNzk4OTA4ODk1OTM2.D7Ipxz32Kc6ZEgFrMZerh9chWTqngFxfPwUcu9jK074g.cKCRkKNsxr2kB0K6TH7_OJqlNGE9QQHh15BzuZVRyLAg.PNG/%2820270102_220000%29%C6%F7%C4%AB%B8%AE%BD%BA%BF%FE%C6%AE_1%BF%F9%C0%CE%BB%F3_340ml%B5%CE%C4%B54%C3%B5%BF%F8_100ml%B4%DC%B0%A1%BA%F1%B1%B3_M9P4.png?type=s3"
+  },
+  {
     "key": "noppakuc/224541045388",
     "blog_id": "noppakuc",
     "blog_name": "커스티바이브",
