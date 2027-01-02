@@ -1,5 +1,54 @@
 [
   {
+    "key": "noppakuc/224541142453",
+    "blog_id": "noppakuc",
+    "blog_name": "커스티바이브",
+    "log_no": "224541142453",
+    "title": "[2027.01.02] GMO 완전표시제 12월 31일 시행, 간장·식용유 확인법",
+    "original_url": "https://blog.naver.com/noppakuc/224541142453",
+    "published_at": "2027-01-03T04:57:34+09:00",
+    "published_date": "2027-01-03",
+    "published_display": "2027-01-03 04:57 KST",
+    "category": "일상꿀팁",
+    "tags": [
+      "GMO완전표시제",
+      "유전자변형식품표시",
+      "간장식용유표시",
+      "NonGMO확인법",
+      "식약처표시제",
+      "장보기꿀팁",
+      "식품안전정보",
+      "일상꿀팁",
+      "커스티바이브"
+    ],
+    "summary": "식품의약품안전처(식약처)가 2026년 12월 31일부터 유전자변형 원료를 사용했다면 최종 완제품에 유전자변형 DNA나 단백질이 남아 있지 않더라도 의무적으로 표시하도록 하는 'GMO 완전표시제'를 본격 시행하면서, 그동안 표시 면제 대상이던 간장과 당류, 식용유지류의 장바구니 확인 기준이 크게 달라집니다. 주방에서 매일 쓰는 간장, 물엿, 올리고당, 콩기름 같은 기초 조미료는 대부분 수입 대두나 옥수수를 원료로 만들지만, 지금까지는 라벨을 뒤져봐도 GMO 원료 사용 여부를 알 수 없는 경우가 많았습니다. 12월 31일 제조·수입분부터는 기준이 '검출 여부'에서 '사용 여부'로 바뀌기 때문에, 소비자가 실.......",
+    "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDNfMTQx/MDAxNzk4OTE5ODQ2OTIz.aTTvv0znAjQPo4agM9ybCid5si7JRRi6Li9jqV0GcFAg.8a21AySsJv3mQbZ4nqJo-Ok0Al8xGolmN55-oGJ2Ocgg.PNG/%2820270102_230000%29GMO%BF%CF%C0%FC%C7%A5%BD%C3%C1%A6_12%BF%F931%C0%CF%BD%C3%C7%E0_%B0%A3%C0%E5%B4%E7%B7%F9%BD%C4%BF%EB%C0%AF_%C8%AE%C0%CE%B9%FD_K9D4.png?type=s3"
+  },
+  {
+    "key": "noppaku/224541141833",
+    "blog_id": "noppaku",
+    "blog_name": "노빠꾸테크토닉",
+    "log_no": "224541141833",
+    "title": "[2027.01.02] LG CNS 사이버 침해 여파, LG AI연구원 임직원 정보 유출",
+    "original_url": "https://blog.naver.com/noppaku/224541141833",
+    "published_at": "2027-01-03T04:55:03+09:00",
+    "published_date": "2027-01-03",
+    "published_display": "2027-01-03 04:55 KST",
+    "category": "노빠꾸테크토닉",
+    "tags": [
+      "LGCNS침해사고",
+      "LGAI연구원",
+      "개인정보유출",
+      "GCSS보안",
+      "임직원정보유출",
+      "스미싱주의",
+      "위탁운영보안",
+      "노빠꾸테크토닉"
+    ],
+    "summary": "LG CNS에서 발생한 사이버 침해사고의 여파가 계열사와 위탁 운영 고객사로 번지고 있습니다. 인사시스템 위탁 운영사인 LG CNS의 기술지원 문의응대 시스템(G-CSS)에 외부 비인가 접근이 발생하면서, LG AI연구원의 전·현직 임직원 주민등록번호와 연봉, 진료기록 등 민감한 개인정보가 유출된 사실이 공식 확인됐습니다. LG AI연구원과 LG CNS가 잇따라 공개한 보안 공지 내용을 바탕으로, 침해가 발생한 시스템의 성격과 유출 범위 확대 경위, 그리고 2차 피싱 피해를 막기 위한 주의사항을 다섯 가지로 짚어봅니다. 1. 인사시스템 문의응대 창구 'G-CSS' 뚫렸다.12월 19일경 유출 LG AI연구원이 12월 29일 자사 홈페이지에 올린 공.......",
+    "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDNfODQg/MDAxNzk4OTE5Njk2ODEw.1JgTvp6FOY80qJnwdQZYmp42dF5i24jodjHAI8gn8Nsg.IMn5aKDsNG-OaWKIM3nTBCHOS-OhQfxr0WX55E59oqMg.PNG/%2820270102_200000%29LGCNS%BB%E7%C0%CC%B9%F6%C4%A7%C7%D8%BF%A9%C6%C4_LGAI%BF%AC%B1%B8%BF%F8%C0%D3%C1%F7%BF%F8%C1%A4%BA%B8%C0%AF%C3%E2_GCSS%BA%F1%C0%CE%B0%A1%C1%A2%B1%D9_R5M2.png?type=s3"
+  },
+  {
     "key": "noppaku/224541130288",
     "blog_id": "noppaku",
     "blog_name": "노빠꾸테크토닉",
