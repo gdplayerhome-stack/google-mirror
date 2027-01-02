@@ -1,5 +1,78 @@
 [
   {
+    "key": "noppaku/224541116383",
+    "blog_id": "noppaku",
+    "blog_name": "노빠꾸테크토닉",
+    "log_no": "224541116383",
+    "title": "[2027.01.02] AI 녹음기 플라우드 클라우드 해킹, 녹취록·AI 요약 노출",
+    "original_url": "https://blog.naver.com/noppaku/224541116383",
+    "published_at": "2027-01-03T03:28:34+09:00",
+    "published_date": "2027-01-03",
+    "published_display": "2027-01-03 03:28 KST",
+    "category": "노빠꾸테크토닉",
+    "tags": [
+      "플라우드해킹",
+      "AI녹음기",
+      "클라우드보안",
+      "개인정보유출",
+      "녹취록노출",
+      "AWS보안",
+      "온디바이스AI",
+      "노빠꾸테크토닉"
+    ],
+    "summary": "전 세계 300만 명 이상이 사용하는 AI 녹음기 업체 '플라우드(Plaud)'의 클라우드 저장소가 해킹돼 일부 사용자의 음성 녹음 파일과 녹취록, AI 요약 정보가 외부에 노출된 사실이 뒤늦게 확인됐습니다. 업무 회의와 사적인 대화는 물론 기기에 함께 담긴 제3자 대화 상대방의 정보까지 영향을 받았을 가능성이 제기되면서, 편리함 뒤에 가려진 AI 하드웨어의 클라우드 보안 문제가 다시 도마에 올랐습니다. 플라우드는 2026년 12월 31일(현지시간) 공식 공지를 통해 아마존웹서비스(AWS) 클라우드 저장소 일부에서 비인가 접근 정황을 발견해 대응에 나섰다고 밝혔습니다. 사고 경위와 회사 측 보상안, 그리고 이용자가 아닌 대화 상.......",
+    "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDNfMjI4/MDAxNzk4OTE0NTA3NzMx.Xjea1ostsEtJp_dev7-L4ZGocKinmLiN4m8sVSJRP6wg.FILb3yUf4l38GvAGV9HqLWKnG5JEyeBkK11DLAHq4_4g.PNG/%2820270102_180000%29AI%B3%EC%C0%BD%B1%E2%C7%C3%B6%F3%BF%EC%B5%E5_AWS%C5%AC%B6%F3%BF%EC%B5%E5%C7%D8%C5%B7_%B3%EC%C0%BD%B3%EC%C3%EB%B7%CFAI%BF%E4%BE%E0%B3%EB%C3%E2_300%B8%B8%C0%CC%BF%EB%C0%DA_H3R7.png?type=s3"
+  },
+  {
+    "key": "noppakuc/224541107269",
+    "blog_id": "noppakuc",
+    "blog_name": "커스티바이브",
+    "log_no": "224541107269",
+    "title": "[2027.01.02] 어린이집 3~5세 급·간식 월 7만2천원, 3세 무상보육",
+    "original_url": "https://blog.naver.com/noppakuc/224541107269",
+    "published_at": "2027-01-03T03:01:59+09:00",
+    "published_date": "2027-01-03",
+    "published_display": "2027-01-03 03:01 KST",
+    "category": "생활정보",
+    "tags": [
+      "어린이집급간식지원",
+      "3세무상교육",
+      "유아무상보육",
+      "월7만2천원",
+      "학생건강검진개편",
+      "기타필요경비",
+      "2027달라지는제도",
+      "육아공공정보",
+      "커스티바이브"
+    ],
+    "summary": "정부가 2026년 12월 31일 발간한 '2027년부터 이렇게 달라집니다' 책자 안내에 따라 2027년 1월 1일부터 어린이집에 다니는 3~5세 유아에게 1인당 월 7만 2,000원 상당의 급·간식 재료비가 지원되며, 2027년 3월부터는 유아 무상교육·보육 지원 대상이 3세까지 확대되고 초·중·고 학생 건강검진 지정 병원 선택권도 넓어집니다. 영유아와 초·중·고 자녀를 둔 학부모 입장에서는 1월 1일부터 곧바로 적용되는 항목과 3월 신학기에 맞춰 시작되는 항목이 나뉘어 있어 시행 시점을 정확히 구분해 두는 것이 중요합니다. 특히 급·간식 재료비는 부모 계좌로 입금되는 현금이 아니라는 점과 출석일수별 차등 기준까지 미리 짚어둘 필요가 있.......",
+    "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDNfMjk4/MDAxNzk4OTEyOTEyNzcx.Ja6z5KQ7ueKt9p2lkU-XDiEkunQpDao-su9LSw9_Cpsg._9r3YI9mj5fqsaMXrJ6jKZ66chY_4l6ZfsySZfbEBLkg.PNG/%2820270102_220500%29%BE%EE%B8%B0%C0%CC%C1%FD_3%BC%BC%BA%CE%C5%CD5%BC%BC_%B1%DE%B0%A3%BD%C4%C0%E7%B7%E1%BA%F1_%BF%F97%B8%B82%C3%B5%BF%F8_%B9%AB%BB%F3%BA%B8%C0%B0%C8%AE%B4%EB_V5K8.png?type=s3"
+  },
+  {
+    "key": "noppaku/224541096758",
+    "blog_id": "noppaku",
+    "blog_name": "노빠꾸테크토닉",
+    "log_no": "224541096758",
+    "title": "[2027.01.02] 큐데이 카운트다운, 은행·국방 양자내성암호 전환 비상",
+    "original_url": "https://blog.naver.com/noppaku/224541096758",
+    "published_at": "2027-01-03T02:35:13+09:00",
+    "published_date": "2027-01-03",
+    "published_display": "2027-01-03 02:35 KST",
+    "category": "노빠꾸테크토닉",
+    "tags": [
+      "큐데이",
+      "양자내성암호",
+      "PQC",
+      "선수집후해독",
+      "양자보안",
+      "금융보안",
+      "국방보안",
+      "노빠꾸테크토닉"
+    ],
+    "summary": "양자컴퓨터 기술이 빠르게 고도화되면서 인터넷뱅킹과 신용카드 결제, 국방·외교 기밀을 지켜온 기존 암호 체계가 한순간에 무력화되는 시점, 이른바 '큐데이(Q-Day)' 카운트다운에 비상이 걸렸습니다. 여기에 고성능 인공지능(AI)이 기존 암호의 수학적 허점까지 파고들면서 보안업계는 2027년을 기술 검증이 아닌 실제 시스템 전환의 분기점으로 보고 있습니다. 한 번 뚫리면 과거 기록까지 소급해 읽힐 수 있는 위험이 커지면서 글로벌 빅테크와 각국 정부 기관이 전환 일정을 앞당기고 있으며, 국내 금융·국방 인프라 역시 대응 속도를 끌어올려야 하는 상황이며 선제적 투자가 요구됩니다. 지금 당장은 안전해 보이는 암호화 통신.......",
+    "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDNfMjI4/MDAxNzk4OTExMzA2NjE2.fSm1vOUnKFR2vs0eE_4zMsfoekzrvVqOMHd1CrB88_cg.xWT42pbTTgANYlvQ_fx9RO7FPSMBfO8ZXZIVQgp3Dp8g.PNG/%2820270102_170000%29%C5%A5%B5%A5%C0%CC%C4%AB%BF%EE%C6%AE%B4%D9%BF%EE_%C0%BA%C7%E0%B1%B9%B9%E6%BE%E7%C0%DA%B3%BB%BC%BA%BE%CF%C8%A3%C0%FC%C8%AF%BA%F1%BB%F3_%BC%B1%BC%F6%C1%FD%C8%C4%C7%D8%B5%B6_%B1%B9%B3%BB2.3%C6%DB%BC%BE%C6%AE_Q7D4.png?type=s3"
+  },
+  {
     "key": "noppaku/224541079338",
     "blog_id": "noppaku",
     "blog_name": "노빠꾸테크토닉",
