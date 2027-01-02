@@ -1,5 +1,53 @@
 [
   {
+    "key": "noppakuc/224540676009",
+    "blog_id": "noppakuc",
+    "blog_name": "커스티바이브",
+    "log_no": "224540676009",
+    "title": "[2027.01.02] 새해 목표 소문내기 vs 혼자 알기, 달성률 차이는",
+    "original_url": "https://blog.naver.com/noppakuc/224540676009",
+    "published_at": "2027-01-02T18:20:29+09:00",
+    "published_date": "2027-01-02",
+    "published_display": "2027-01-02 18:20 KST",
+    "category": "건강",
+    "tags": [
+      "새해목표",
+      "작심삼일극복",
+      "목표달성심리학",
+      "자기조절",
+      "습관형성",
+      "전측대상피질",
+      "실천기록",
+      "커스티바이브"
+    ],
+    "summary": "새해를 맞아 운동, 금연, 자격증 취득 같은 목표를 세운 뒤 가족이나 SNS에 널리 알릴지, 아니면 혼자 조용히 실천할지 고민하는 분이 많습니다. 흔히 주변에 선언하면 책임감이 생겨 잘 지킬 것이라 생각하기 쉽지만, 심리학 연구 결과는 정반대 경향을 보여줍니다. 목표 자체를 미리 떠벌리는 행동은 오히려 뇌에 가짜 성취감을 주어 실천 의지를 꺾을 수 있고, 반대로 목표를 향해 매일 해낸 '실천 과정'을 기록하고 공유할 때 달성률이 크게 높아지는 것으로 나타났습니다. 매년 1월 야심 차게 세운 다짐이 작심삼일로 끝나는 이유를 단순히 '의지력 부족' 탓으로만 돌릴 필요는 없습니다. 우리의 뇌가 타인의 인정과 보.......",
+    "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDJfMjk4/MDAxNzk4ODgxNjIyNDU0.sKldYr3RtGtT0ahr1eevv4axzcPJ85W2wSlPHk8Krn8g.B8M3KrD7gBeY5e4OsdgpfUIi3HKVPK3JlmEAfZjvwGIg.PNG/%2820270102_150000%29%BB%F5%C7%D8%B8%F1%C7%A5_%C1%D6%BA%AF%BF%A1%BC%D2%B9%AE%B3%BB%B1%E2vs%C8%A5%C0%DA%B1%E2%B7%CF%C7%CF%B1%E2_%BD%C7%C3%B5%C0%B2%B3%F4%C0%CC%B4%C2%BD%C9%B8%AE%B9%FD_F5R9.png?type=s3"
+  },
+  {
+    "key": "noppaku/224540659434",
+    "blog_id": "noppaku",
+    "blog_name": "노빠꾸테크토닉",
+    "log_no": "224540659434",
+    "title": "[2027.01.02] GitHub hatchet 스타 8.8천, 내구 워크플로 엔진",
+    "original_url": "https://blog.naver.com/noppaku/224540659434",
+    "published_at": "2027-01-02T18:02:50+09:00",
+    "published_date": "2027-01-02",
+    "published_display": "2027-01-02 18:02 KST",
+    "category": "노빠꾸테크토닉",
+    "tags": [
+      "hatchet",
+      "AI에이전트워크플로",
+      "내구실행",
+      "DurableExecution",
+      "Postgres",
+      "GitHub트렌딩",
+      "오픈소스자동화",
+      "노빠꾸테크토닉"
+    ],
+    "summary": "AI 에이전트에게 리서치나 코드 수정, 대량 데이터 처리처럼 시간이 오래 걸리는 작업을 맡겼을 때 네트워크 일시 오류나 프로세스 재시작 한 번으로 처음부터 다시 실행해야 하는 번거로움을 줄여주는 오픈소스 엔진 'hatchet-dev/hatchet'가 개발자들 사이에서 주목받고 있습니다. 2027년 1월 1일 오후 3시 10분(KST) GitHub API 실측 기준 스타 8,834개(최신 릴리스 v0.123.4)를 기록한 Hatchet은 Go 언어와 PostgreSQL(Postgres)을 기반으로 장시간 에이전트 작업을 끊기지 않고 이어 돌리는 내구 워크플로(Durable Workflow) 기능을 제공합니다. 일반적인 백그라운드 작업 큐는 \"작업이 실패하면 전체 함수를 처음부터 다시.......",
+    "thumbnail": "https://blogthumb.pstatic.net/MjAyNzAxMDJfMjE2/MDAxNzk4ODgwNTU1Nzk2.b0OdTNFVoF5eTKdM_LDQ1it6zgVtl9S7iCal8bjiTzog.ynlCiJACErZavJ71OHhhpQokuLxl4WaCoQRh0OCGZ0Ug.PNG/%2820270102_150500%29GitHub_hatchet_AI%BF%A1%C0%CC%C0%FC%C6%AE_%C1%DF%B4%DC%BE%F8%C0%CC%C0%CC%BE%EE%B5%B5%B4%C2_%B3%BB%B1%B8%BF%F6%C5%A9%C7%C3%B7%CE%BF%A3%C1%F8_H7V5.png?type=s3"
+  },
+  {
     "key": "noppaku/224540627706",
     "blog_id": "noppaku",
     "blog_name": "노빠꾸테크토닉",
